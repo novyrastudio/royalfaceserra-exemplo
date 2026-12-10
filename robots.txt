@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://royalface.com.br/unidade/serra/sitemap.xml
